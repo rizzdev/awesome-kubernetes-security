@@ -151,6 +151,7 @@ A tool earns a spot here by doing something specific well and being open about h
 
 - **[Peirates](https://github.com/inguardians/peirates)** · Kubernetes penetration testing tool for privilege escalation and lateral movement inside a cluster
 - **[kdigger](https://github.com/quarkslab/kdigger)** 🌿 · Context-discovery toolkit with recon plugins run from inside a pod during a pentest
+- **[Darkmoon](https://github.com/ASCIT31/Dark-Moon)** · Open source autonomous AI agent that pentests Kubernetes clusters end to end alongside web, API and Active Directory targets, fully self hosted.
 - **[Kubetap](https://github.com/soluble-ai/kubetap)** · kubectl plugin that deploys intercepting proxies in front of Services for traffic inspection
 - **[KubeHound](https://github.com/DataDog/KubeHound)** · Datadog's tool for building and querying Kubernetes attack graphs to find privilege-escalation paths
 - **[managed-kubernetes-auditing-toolkit](https://github.com/DataDog/managed-kubernetes-auditing-toolkit)** 🌿 · All-in-one toolkit for auditing security issues specific to EKS, GKE and AKS
