@@ -130,6 +130,7 @@ A tool earns a spot here by doing something specific well and being open about h
 - **[Secrets Store CSI Driver](https://github.com/kubernetes-sigs/secrets-store-csi-driver)** · Official SIG driver that mounts secrets from external vaults into pods as CSI volumes
 - **[SOPS](https://github.com/getsops/sops)** · CNCF sandbox tool for encrypting YAML/JSON/env files with AWS KMS, GCP KMS, Azure Key Vault, age or PGP
 - **[akv2k8s](https://github.com/SparebankenVest/azure-key-vault-to-kubernetes)** 🌿 · Injects and syncs Azure Key Vault secrets, keys and certificates into Kubernetes without exposing native Secrets
+- **[trstctl](https://github.com/ctlplne/trstctl)** 🌿 · Issues short-lived Kubernetes ServiceAccount tokens and tracks their leases
 
 <a id="rbac-tooling"></a>
 ## 🔑 RBAC Tooling
@@ -188,4 +189,4 @@ A tool earns a spot here by doing something specific well and being open about h
 
 ---
 
-*Last audited 2026-07-22 · 102 items · [Submit an entry](contributing.md)*
+*Last audited 2026-07-22 · 103 items · [Submit an entry](contributing.md)*
