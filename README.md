@@ -120,6 +120,7 @@ A tool earns a spot here by doing something specific well and being open about h
 - **[netpol-analyzer](https://github.com/np-guard/netpol-analyzer)** 🌿 · Go library and CLI for analyzing and diffing NetworkPolicy connectivity configurations
 - **[Otterize intents-operator](https://github.com/otterize/intents-operator)** 🌿 · Auto-generates NetworkPolicy, Kafka ACLs and IAM policies from declarative access intents
 - **[Netchecks](https://github.com/hardbyte/netchecks)** 🌿 · Operator and CLI for asserting network conditions (DNS, HTTP, TCP, Postgres) behave as expected
+- **[ZeroLog Proxy Converter](https://github.com/ZerologCH/proxy-converter)** 🌿 · Local-first Rust/WebAssembly CLI and web tool converting Kubernetes Ingress NGINX configs to Gateway API with fail-loud security-loss diagnostics
 
 <a id="secrets-management"></a>
 ## 🔐 Secrets Management
